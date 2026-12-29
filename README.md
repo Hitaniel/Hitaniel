@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Hitansh 👋
 
-<!--
-**Hitaniel/Hitaniel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at BMSCE, currently building my programming skills and working on problem-solving.
 
-Here are some ideas to get you started:
+This repository is where I keep my coding practice and solutions as I learn and improve.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Python, Java
+
+**Practice Platforms:**
+- HackerRank – Python
+- Codeforces – Java
+
+### A Little About Me
+- 🎬 Big Marvel fan.
+- ⚽ Enjoy playing football.
+- 🏸 Badminton enthusiast.
+
+I'll keep adding new solutions as I practise.
+
+Thanks for stopping by!
